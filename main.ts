@@ -25,12 +25,12 @@ const ATR_N = 14;
 const BUY_PCT = 20;
 const MAX_POSITIONS = 3;
 const MAX_EXPOSURE = 0.5;
-const CONFIRM_STEPS = 3;
+const CONFIRM_STEPS = 7;
 const COOLDOWN = 10;
 const MIN_HOLD = 10;
-const STOP_ATR = 1.8;
+const STOP_ATR = 1.5;
 const DD_GUARD = 0.035;
-const MIN_MOM = 0.003;      // 0.3% over the momentum window
+const MIN_MOM = 0.005;      // 0.5% over the momentum window
 const MIN_SPREAD = 0.0015;  // fast EMA at least 0.15% above slow EMA
 
 interface Candle { asset: string; t: number; open: number; close: number }

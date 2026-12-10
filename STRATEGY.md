@@ -17,3 +17,6 @@ The bot mirrors the ledger exactly (integer pBTC accounting, 0.3% fee, fills at 
 
 ## Practice result
 On the 1–4 Dec practice window, a local replay of the ledger rules gives score 0.9851 (final 1.0017 BTC, worst drawdown 1.66%, 34 trades), against 0.6208 for the momentum baseline.
+
+## 10 Dec tuning (submitted improvement)
+More selective entries beat the original on the practice window and on both halves of it separately (H1 0.9960 vs 0.9935, H2 0.9998 vs 0.9894): CONFIRM_STEPS 3→7, STOP_ATR 1.8→1.5, MIN_MOM 0.3%→0.5%. Full-window replay: score 0.9989 (final 1.0104 BTC, worst drawdown 1.13%, 20 trades, fees 0.0121 BTC). Fewer, better-confirmed trades cut fee drag (0.0204→0.0121 BTC) and the worst drawdown, which is what the score multiplies.
